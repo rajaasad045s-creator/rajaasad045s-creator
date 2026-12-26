@@ -1,16 +1,18 @@
-## Hi there 👋
+# Muhammad Asad — WordPress Developer & SEO Specialist
 
-<!--
-**rajaasad045s-creator/rajaasad045s-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build fast WordPress websites and run practical SEO for small businesses in Canada, Australia, the US and the UK, working remotely.
 
-Here are some ideas to get you started:
+## What I do
+- WordPress website development
+- Technical SEO and on-page SEO
+- Local SEO and Google Business Profile optimization
+- WordPress speed optimization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Useful links
+- Website: https://asad.zeerankers.com/
+- SEO packages and pricing: https://asad.zeerankers.com/seo-packages-pricing/
+- How much does SEO cost in Canada? https://asad.zeerankers.com/how-much-does-seo-cost-in-canada/
+- How much does SEO cost in Australia? https://asad.zeerankers.com/how-much-does-seo-cost-in-australia/
+- Free SEO mini-audit: https://asad.zeerankers.com/free-seo-mini-audit/
+
+Clear pricing, no lock-in contracts, and progress updates in plain language while the work is in progress.
